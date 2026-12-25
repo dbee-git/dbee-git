@@ -1,33 +1,22 @@
 # Thiphees Priyan R
 
-Final-year Computer Science & Engineering (Data Science)
-student at SRM IST | Class of 2027
+Final-year B.Tech CSE (Data Science), SRM IST · Expected June 2027
+Applied AI · GenAI · NLP · Data Analytics · Available Bengaluru/Chennai from Jan 2027
 
-Interested in Applied AI, Generative AI, NLP,
-Data Science and Business Analytics.
+Portfolio: https://dbee-git.github.io/ · LinkedIn: https://www.linkedin.com/in/thiphees-priyan-271568285
 
-## Featured Projects
+## Featured projects
 
-| Project | Focus |
-|---|---|
-| [TOUCHLINE AI](https://github.com/dbee-git/Touchline-AI) | Generative AI, LLMs, RAG and football intelligence |
-| [DOCWISE AI](https://github.com/dbee-git/DOCWISE-AI) | Transformer fine-tuning, NER, OCR and document intelligence |
-| [REPLAYD](https://github.com/dbee-git/REPLAYD) | Creator automation, video processing and campaign analytics |
-
-## Technical Skills
-
-- AI: Generative AI, LLMs, NLP, RAG, Transformers, NER
-- ML: PyTorch, Scikit-learn, Hugging Face
-- Data: Python, SQL, Pandas, NumPy, Power BI, ETL
-- Engineering: FastAPI, SQLite, FAISS, Git, Automated Testing
+- **Touchline AI** — RAG football analytics with claim verification and abstention. 97.8% Hit@3 (88/90 dev), 0/10 unsupported. [Live demo](https://dbee-git.github.io/Touchline-AI/)
+- **REPLAYD** — Live full-stack creator SaaS: React, FastAPI, Supabase auth, upload quotas, 75 tests. [Live](https://replayd-saa-s.vercel.app)
+- **DOCWISE AI** — Document extraction with OCR, evidence and human review. DistilBERT 64.88% field F1. [Live](https://docwise-ai.onrender.com)
+- **RULWISE** — Turbofan remaining-useful-life benchmark, 5 models, engine-grouped splits. XGBoost RMSE 13.05 ± 0.53. [Demo](https://rulwise-36gdihyweapp7ecpbmwarbx.streamlit.app)
+- **HIREWISE** — Recruitment analytics warehouse, PostgreSQL/DuckDB SQL, 1.25M applications, FastAPI. [Demo](https://hirewise-qrmtrsrrbielqtvugkqyju.streamlit.app)
 
 ## Experience
 
-Freelance football content and automation developer.
-Generated $2,000+ through international content campaigns
-and developed REPLAYD to address repetitive creator workflows.
+Freelance football content and automation developer — $2,000+ earned, 80M+ views across international campaigns.
 
-## Opportunities
+## Skills
 
-Open to AI/ML, GenAI, Data Science and Analytics
-internships and graduate roles from January 2027.
+Python, Java, JavaScript, React, FastAPI, SQL/PostgreSQL, PyTorch, Transformers, RAG, FAISS, XGBoost, Streamlit, Git/GitHub
