@@ -7,6 +7,7 @@ Portfolio: https://dbee-git.github.io/ · LinkedIn: https://www.linkedin.com/in/
 
 ## Featured projects
 
+- **AGENTWISE** — LLM agent evaluation & observability: trace ingestion, golden-dataset evals, regression compare, human review queue. Next.js/TypeScript, FastAPI, PostgreSQL, hashed API keys, workspace isolation, 11 backend tests. [Live](https://agentwise-seven.vercel.app) · [Repo](https://github.com/dbee-git/AGENTWISE)
 - **Touchline AI** — RAG football analytics with claim verification and abstention. 97.8% Hit@3 (88/90 dev), 0/10 unsupported. [Live demo](https://dbee-git.github.io/Touchline-AI/)
 - **REPLAYD** — Live full-stack creator SaaS: React, FastAPI, Supabase auth, upload quotas, 75 tests. [Live](https://replayd-saa-s.vercel.app)
 - **DOCWISE AI** — Document extraction with OCR, evidence and human review. DistilBERT 64.88% field F1. [Live](https://docwise-ai.onrender.com)
