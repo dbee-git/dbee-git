@@ -26,4 +26,4 @@ Python, Java, JavaScript, React, FastAPI, SQL/PostgreSQL, PyTorch, Transformers,
 
 - IBM SkillsBuild — Artificial Intelligence Fundamentals (Dec 2026)
 - Hugging Face Agents Course — Certificate of Excellence (Dec 2026)
-- HackerRank — Problem Solving (Basic), SQL (Basic), Java (Basic), Python (Basic) (Dec 2026)
+- HackerRank — Software Engineer Intern, Problem Solving (Basic), SQL (Basic), Java (Basic), Python (Basic) (Dec 2026)
